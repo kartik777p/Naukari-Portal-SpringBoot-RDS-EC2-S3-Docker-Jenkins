@@ -1,0 +1,14 @@
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/SpringBootNaukariS3AppApplication.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/config/AwsS3Config.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/controller/CandidateRestController.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/controller/RecruiterRestController.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/exception/CandidateAlreadyExistException.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/exception/CandidateNotFoundException.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/exception/EmailNotNullException.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/exception/ErrorResponse.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/exception/GlobalExceptionHandler.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/exception/ResumeAccessException.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/exception/ResumeUploadException.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/model/Candidate.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/repository/ICandidateRepository.java
+/Users/apple/Desktop/SB-AWS/SpringBoot-Naukari-S3-APP/src/main/java/com/nit/service/NaukariPortalService.java

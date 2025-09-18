@@ -1,0 +1,15 @@
+com/nit/controller/RecruiterRestController.class
+com/nit/exception/CandidateAlreadyExistException.class
+com/nit/config/AwsS3Config.class
+com/nit/model/Candidate.class
+com/nit/exception/EmailNotNullException.class
+com/nit/exception/GlobalExceptionHandler.class
+com/nit/dto/ErrorResponse$ErrorResponseBuilder.class
+com/nit/SpringBootNaukariS3AppApplication.class
+com/nit/repository/ICandidateRepository.class
+com/nit/exception/CandidateNotFoundException.class
+com/nit/controller/CandidateRestController.class
+com/nit/exception/ResumeAccessException.class
+com/nit/service/NaukariPortalService.class
+com/nit/dto/ErrorResponse.class
+com/nit/exception/ResumeUploadException.class
